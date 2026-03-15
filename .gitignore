@@ -1,0 +1,34 @@
+# --- Python 基础环境 ---
+# 虚拟环境文件夹 (非常重要，否则 Git 会因为几千个小文件卡死)
+venv/
+.venv/
+env/
+.env/
+
+# Python 字节码缓存 (自动生成，不需要传)
+__pycache__/
+*.py[cod]
+
+# --- 训练数据与模型权重 ---
+# 数据集 (CIFAR-10 数据通常很大)
+data/
+
+# 模型权重文件 (防止体积过大超过 GitHub 100MB 限制)
+*.pth
+*.pt
+*.ckpt
+*.model
+
+# --- 日志与结果 ---
+# 训练过程生成的日志和图片
+*.log
+image/
+result-*/
+
+# --- VS Code 配置 ---
+# VS Code 本地的配置文件
+.vscode/
+
+# --- 系统生成的隐藏文件 ---
+.DS_Store
+Thumbs.db
